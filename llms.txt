@@ -1,0 +1,19 @@
+# searchable-fintech-ocr-python
+
+> A Python service that OCRs payment PDFs and indexes extracted text for audit-friendly retrieval.
+
+## What this repository proves
+
+User outcome: A typed payment-document workflow with OCR, retrieval, and a visible risk decision.
+Use case: payment document search
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url=BASE_URL`
+
+Infrai capabilities used: pdf.ocr, vector.upsert, vector.query
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_decision.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
